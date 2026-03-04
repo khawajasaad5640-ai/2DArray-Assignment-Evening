@@ -1,0 +1,1 @@
+Take input of two matrices and calculate the sum of their rows, columns, forward (main) diagonal, and reverse (secondary) diagonal for educational purposes.
